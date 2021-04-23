@@ -8,7 +8,7 @@ These files are using one's account credentials, therefore a solution is needed 
 
 ### How does it work?
 
-This Action triggers on a PR with master, according to the Dockerfile added to the repository, a Docker image will be built, and then published to the DockerHub repository of the account linked to the repository secrets. The image can then be found on DockerHub and downloaded with docker with `sudo docker pull NAME_OF_REPO/sec-certs:latest`.
+A PR on `master` triggers this Action. According to the Dockerfile added to the repository, a Docker image will be built, and then published to the DockerHub repository of the account linked to the repository secrets. The image can then be found on DockerHub and downloaded with docker with `sudo docker pull NAME_OF_REPO/sec-certs:latest`.
 
 ### Versioning
 
