@@ -1,5 +1,5 @@
 # Concept
-The files contained in the /.github/workflows folder will set workflows and will be shown in the **_Actions_** menu of the repository, depending on their content, they will be triggered on various events.
+The files contained in the `/.github/workflows` folder will set workflows and will be shown in the **_Actions_** menu of the repository, depending on their content, they will be triggered on various events.
 
 # Security info
 These files are using one's account credentials, therefore a solution is needed to hide the credentials. For this purpose we use the _**secrets**_ functionnality that allows us to have encyphered variables callable through a specific syntax (e.g. ${{secrets.MY_CREDENTIALS}} ).
