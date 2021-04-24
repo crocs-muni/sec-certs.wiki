@@ -1,8 +1,13 @@
 # Concept
 The files contained in the `/.github/workflows` folder will set workflows and will be shown in the **_Actions_** menu of the repository, depending on their content, they will be triggered on various events.
 
+Currently, this repository defines three actions:
+1. Run of `test` folder on any push to any branch in the repository.
+2. Build and publish Docker image on [DockerHub](https://hub.docker.com/) on push or PR to `master` branch.
+3. Build and publish Python package to [PyPi](https://pypi.org/) on push or PR to `master` branch. 
+
 # Security info
-These files are using one's account credentials, therefore a solution is needed to hide the credentials. For this purpose we use the _**secrets**_ functionnality that allows us to have encyphered variables callable through a specific syntax (e.g. ${{secrets.MY_CREDENTIALS}} ).
+These files are using one's account credentials, therefore a solution is needed to hide the credentials. For this purpose, we use the _**secrets**_ functionality that allows us to have encrypted variables callable through a specific syntax (e.g. ${{secrets.MY_CREDENTIALS}} ).
 
 # Docker image building and publishing
 
